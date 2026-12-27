@@ -1,83 +1,34 @@
-# CV
+# Ahmed Nadeem
 
-Ahmed Nadeem
+Senior Android Engineer, Lahore, Pakistan
 
-Software Engineer
+[Email](mailto:ahmed210899@gmail.com) | [LinkedIn](https://www.linkedin.com/in/vhmn/) | [GitHub](https://github.com/vhmvd) | [CV as PDF](Ahmed_Nadeem.pdf)
 
-Phone: +92 336 6443449
+Android engineer with 4.5 years at Dubizzle Labs, promoted three times from Associate to Principal and now leading a team of eight. Started the Kotlin and Jetpack Compose codebase behind OLX Pakistan and seven dubizzle apps across the Middle East, and led the teams that moved them to it.
 
-|[Email](mailto:ahmed210899@gmail.com)|[LinkedIn](https://www.linkedin.com/in/vhmn/)|[GitHub](https://github.com/vhmvd)|
-|---|---|---|
+## Experience: Dubizzle Labs
 
-Lahore, PK
+### Principal Software Engineer, Jul 2026 to present
+- Lead a team of seven engineers and one QA, with five direct reports.
+- Led the team that moved dubizzle's seven Middle East apps from React Native to native Kotlin and Compose. App size fell by 60%.
+- Main Android engineer on the native rewrite of a React Native app for property agents.
+- Introduced AI coding agents to the team, with specs, automated tests and release checks that every change must pass.
 
-## SUMMARY
+### Senior Software Engineer, Feb 2024 to Jun 2026
+- Led engineering of OLX Pakistan, growing from one direct report to five.
+- Cut 90th percentile startup time by more than 70%.
+- Reduced ANRs by 80% and production crashes by more than 60%.
+- Cut app size by 55%, from 34.5 MB to 15.6 MB.
 
-I am an accomplished software engineer with a passion for creating high-quality Android applications. With hands-on experience in various technologies, I am a self-motivated problem solver dedicated to delivering top-quality solutions. I am excited to take on new challenges that allow me to make a positive impact.  
+### Software Engineer, Feb 2023 to Jan 2024
+- Built most of Dubai Transactions on Bayut, the UAE property portal.
+- Built Bayut's second-generation search filters and added past sale and rental history to its listings.
 
-## EXPERIENCE
+### Associate Software Engineer, Jun 2022 to Feb 2023
+- Rebuilt Bayut's login and sign-up, and cut screen inflation time by about 50%.
 
-### Software Engineer
+## Skills
+Kotlin, Java, Jetpack Compose, Coroutines, Flow, MVVM, Hilt, Room, Retrofit, OkHttp, Ktor, Gradle, Macrobenchmark, Baseline Profiles, GitHub Actions, Firebase
 
-|Dubizzle Labs, Lahore, PK|02/2023 - Present|
-|:---|---:|
-
-Dubizzle Group owns and operates bespoke classifieds portals in emerging markets, primarily in the MENA, South Asia, and Southeast Asia regions.
-
-- Spearheaded the development of the Dubai Transactions feature, providing historical property rental and purchase trends in Dubai.
-- Led the creation of the Filter V2 experience for Bayut, offering real-time inventory-based filtering.
-- Implemented Kotlin Flows and coroutines, addressing performance bottlenecks.
-- Enhanced the Popular Properties feature on Bayut by dynamically showing property types based on the selected location.
-- Improved the Nearby Locations feature on Bayut by presenting locations based on property count.
-- Strengthened the data layer and introduced a domain layer.
-
-***
-
-### Associate Software Engineer
-
-|Dubizzle Labs, Lahore, PK|06/2022 - 02/2023|
-|:---|---:|
-
-- Designed and developed the Map V2 experience for Bayut, incorporating clustering based on zoom levels.
-- Introduced the Property History feature using Compose.
-- Successfully revamped the login/registration process for Bayut.
-- Migrated modules from Java to Kotlin.
-
-***
-
-### Intern (Remote)
-
-|Mission-Critical Communication LLC, ‎Hawaii, US|06/2021 - 01/2022|
-|:---|---:|
-
-- Conducted in-depth use case research and played a pivotal role in product design.
-- Managed cloud and infrastructure systems.
-
-***
-
-### Intern (Remote)
-
-|Easy2Employ LLC, Wayoming, US|09/2021 - 12/2021|
-|:---|---:|
-
-- Conducted research and fine-tuned AI models.
-- Engineered a SIAMESE network to score CVs.
-- Performed data cleaning and preprocessing.
-
-## SKILLS
-
-- Programming Languages: Kotlin, Java
-- Tools: Android Studio, Git
-- Software Architecture: Jetpack, MVVM, MVI
-- Design Patterns: SOLID
-- Data Structures: OOP
-- Databases: Elasticsearch, Firebase
-- Cloud Services: GCP, AWS
-- REST APIs, Algolia
-
-## EDUCATION
-
-Bachelor of Science in Computer Science
-
-|Ghulam Ishaq Khan Institute of Science & Technology, Topi, PK|08/2018 - 06/2022|
-|:---|---:|
+## Education
+BS Computer Science, Ghulam Ishaq Khan Institute of Engineering Sciences and Technology, 2018 to 2022
