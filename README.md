@@ -9,7 +9,7 @@ Android engineer with 4.5 years at Dubizzle Labs, promoted three times from Asso
 ## Experience: Dubizzle Labs
 
 ### Principal Software Engineer, Jul 2026 to present
-- Lead a team of seven engineers and one QA, with five direct reports.
+- Lead and mentor a team of eight.
 - Led the team that moved dubizzle's seven Middle East apps from React Native to native Kotlin and Compose. App size fell by 60%.
 - Main Android engineer on the native rewrite of a React Native app for property agents.
 - Cut slow cold starts by over 40% on OLX Pakistan and dubizzle Egypt with baseline profiles.
