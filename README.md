@@ -12,12 +12,12 @@ Android engineer with 4.5 years at Dubizzle Labs, promoted three times from Asso
 - Lead a team of seven engineers and one QA, with five direct reports.
 - Led the team that moved dubizzle's seven Middle East apps from React Native to native Kotlin and Compose. App size fell by 60%.
 - Main Android engineer on the native rewrite of a React Native app for property agents.
+- Cut slow cold starts by over 40% on OLX Pakistan and dubizzle Egypt with baseline profiles.
 - Introduced AI coding agents to the team, with specs, automated tests and release checks that every change must pass.
 
 ### Senior Software Engineer, Feb 2024 to Jun 2026
 - Led engineering of OLX Pakistan, growing from one direct report to five.
-- Cut 90th percentile startup time by more than 70%.
-- Reduced ANRs by 80% and production crashes by more than 60%.
+- Halved slow cold starts on OLX Pakistan and cut its crash rate by about 60%.
 - Cut app size by 55%, from 34.5 MB to 15.6 MB.
 
 ### Software Engineer, Feb 2023 to Jan 2024
